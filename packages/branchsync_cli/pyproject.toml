@@ -1,0 +1,9 @@
+[project]
+name = "branchsync-cli"
+version = "0.1.0"
+description = "BranchSync command-line (bsync) — maintenance mode"
+requires-python = ">=3.8"
+dependencies = ["schedule"]
+
+[project.scripts]
+bsync = "branchsync_cli.main:cli"
